@@ -1,0 +1,16 @@
+{
+  "Safety Incidents": [
+    {"type": "excel", "path": "data/safety_incidents.xlsx"},
+    {"type": "manual"}
+  ],
+  "Environmental Metrics": [
+    {"type": "csv", "path": "data/environmental_data.csv"}
+  ],
+  "Health & Hygiene": [
+    {"type": "excel", "path": "data/health_assessments.xlsx"}
+  ],
+  "Compliance & Audits": [
+    {"type": "pdf",   "path": "data/audit_report_q1.pdf"},
+    {"type": "excel", "path": "data/audit_tracker.xlsx"}
+  ]
+}

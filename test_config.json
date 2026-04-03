@@ -1,0 +1,14 @@
+{
+  "Safety Incidents": [
+    {"type": "excel", "path": "test_ehs_data.xlsx", "sheet": "Safety Incidents"}
+  ],
+  "Environmental Metrics": [
+    {"type": "excel", "path": "test_ehs_data.xlsx", "sheet": "Environmental Metrics"}
+  ],
+  "Health & Hygiene": [
+    {"type": "excel", "path": "test_ehs_data.xlsx", "sheet": "Health & Hygiene"}
+  ],
+  "Compliance & Audits": [
+    {"type": "excel", "path": "test_ehs_data.xlsx", "sheet": "Compliance & Audits"}
+  ]
+}
